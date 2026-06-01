@@ -1,0 +1,18 @@
+{
+  "name": "Unsere Speisekarte",
+  "short_name": "Speisekarte",
+  "description": "Bestell bei deinem Partner",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0e17",
+  "theme_color": "#0f0e17",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
